@@ -106,7 +106,7 @@ Each case row is assessed across five dimensions:
 | RESP-002 | ⚠️ Giorgio Armani named but denied; no filing identity known | ❌ unattributed_proxy | ✅ 57 posts removed; restoration claimed (SRC-058, SRC-059), not confirmed with newsroom | ⚠️ Not appealed (editorial decision) | ✅ SRC-019; SRC-020; SRC-058; SRC-059 | 🔍 Obtain Armani denial statement as primary source (currently inferred) |
 | RESP-003 | ⚠️ Same as RESP-002 | ❌ unattributed_proxy | ✅ Posts removed; restoration claimed (SRC-058, SRC-059), not confirmed with newsroom | ⚠️ Not appealed | ✅ SRC-019; SRC-052; SRC-058; SRC-059 | 🔍 Same; confirm restoration with newsroom |
 | RESP-004 | ✅ AiPlex named in notice | ✅ claimed_affiliation | ✅ 6 posts removed | ❌ Unknown | ✅ SRC-020; SRC-021; SRC-031 (closed vault); SRC-038 | 🔍 No Google TR snapshot attached (`sender_volume_evidence` cites SRC-038); notices in the vault contain a MarkScan domain address |
-| RESP-005 | ✅ AiPlex named | ✅ claimed_affiliation | ✅ Wave of removals documented (21→61→358) | ❌ Unknown | ✅ SRC-022; SRC-021; SRC-032 (closed vault); SRC-038 | 🔍 No Google TR snapshot attached; confirm exact removal counts with editorial; notices in the vault contain a MarkScan domain address |
+| RESP-005 | ✅ AiPlex named | ✅ claimed_affiliation | ✅ Wave of removals documented (21→61→358) | ❌ Unknown | ✅ SRC-022; SRC-091; SRC-092; SRC-021; SRC-032 (closed vault); SRC-038 | 🔍 No Google TR snapshot attached; removal counts confirmed in newsroom posts 14544, 14546, 14554 (2026-11-28); start date (13 vs 15 April) pending confirmation with the newsroom; notices in the vault contain a MarkScan domain address |
 | RESP-006 | ❌ Not disclosed | ❌ unattributed_proxy | ✅ Seven block/removal events documented | ⚠️ Partially restored | ✅ SRC-022; SRC-060; SRC-061 | ⚠️ Single source; no vendor. Temporal clustering with RESP-004/005 is circumstantial evidence of same campaign |
 
 **Cluster priority (HIGH):** RESP-001 was recoded from permanent loss to restored (2026-11-24; researcher-confirmed, SRC-062). Vendor gap for RESP-001/002/003/006 is the largest open research question in the Kazakhstan cluster.
@@ -172,19 +172,24 @@ Each case row is assessed across five dimensions:
 
 ## Priority Research Queue
 
-Ordered by impact on publication readiness:
+Ordered by impact on publication readiness (status checked against `main` on 2026-11-28):
 
-1. **MON-001 second source** — WhatsApp exchange corroboration. Highest narrative value case.
-2. **GAYLAN-001 legal notice document** — Parliamentary accusation; needed for policy brief.
-3. **AIPLEX-001 second public source** — Now `Confirmed`; add a second public source that documents the removals.
-4. **ACT-004 (Ares Rights) registry record** — Needed before Ares Rights can be used as a confirmed vendor in outputs.
-5. **ACT-005 (Initiatrix Technologies) registry record** — Same rationale.
-6. **SHISH-002 MarkScan ↔ AiPlex link** — If confirmed, strengthens AiPlex attribution across Kazakhstan cluster.
-7. **ELIM-008 vendor attribution upgrade** — Only Eliminalia case where vendor link is weak.
-8. **Google TR snapshot archival** (RESP-004/005, LMC-002/003, GAYLAN-001) — Not attached; `sender_volume_evidence` now cites public articles instead. Volatile evidence; archive immediately.
-9. **SRC-022 link** — Title refers to the April 2026 wave counts and Instagram statistics, but the URL points to post 14258 (8 March 2026, 'Giorgio Armani' removals). Find the correct April post(s) and fix the URL; check SRC-033 (same URL) as well.
-10. **LEMONDE-001 archive** — Lumen notice 40471185 checked by a researcher (SRC-064, 2026-11-25); add a Wayback snapshot to `archive_url` and confirm the claimed Frontier Times "original" URL (`abuse_mechanism = backdated_article`).
-11. **Malta (CTX-MT-001)** — Retrieve the Lumen notices behind Google's removal messages for Maltese news sites and blogs (search terms used by EDMO/MedDMO: "ram tumuluri", "vitals global healthcare") to identify target outlets, dates and claimants; episodes meeting §3 criteria move to `cases.csv`.
+1. **GAYLAN-001 legal notice document** — SRC-030 (`primary_legal_document`) links to MP Dr. Abdillahi Hashi Abib's post on X, not to the notice itself. Retrieve the notice as a document, archive it (`archive_url` in `sources.csv`), and record it in the vault if it cannot be published.
+2. **ACT-005 (Initiatrix Technologies) registry record** — `registration_number`, `registration_source` and `registration_url` are still empty ("India MCA — registration details not confirmed in primary sources"). Needed before Initiatrix can be used as a confirmed vendor in outputs.
+3. **SHISH-002 MarkScan ↔ AiPlex link** — `actors.csv` (ACT-002): "Relationship to AiPlex Software unconfirmed." If confirmed, it strengthens AiPlex attribution across the Kazakhstan cluster.
+4. **ELIM-008 vendor attribution** — still `unattributed_proxy`, claimant `Unknown`, single source (SRC-009). The only Eliminalia-cluster episode without a vendor link.
+5. **Google TR snapshot archival** (RESP-004/005, LMC-002/003, GAYLAN-001) — `sender_volume_evidence` cites public articles (czhr.info) or the reporter ID only; no archived Transparency Report snapshot is attached. Volatile evidence; archive immediately.
+6. **LEMONDE-001 archive** — add a Wayback snapshot of Lumen notice 40471185 to `archive_url` of SRC-064 in `sources.csv` (`cases.csv` has no archive field), and confirm the claimed Frontier Times "original" URL (`abuse_mechanism = backdated_article`).
+7. **Malta (CTX-MT-001)** — retrieve the Lumen notices behind Google's removal messages for Maltese news sites and blogs (search terms used by EDMO/MedDMO: "ram tumuluri", "vitals global healthcare") to identify target outlets, dates and claimants; episodes meeting §3 criteria move to `cases.csv`.
+8. **RESP-005 start date** — the dataset gives 2026-04-13 (`.xlsx`, W06), while the newsroom posts with the counts fall on 15–17 April (14544 edited 15 April, publication date not shown; 14546, 16 April; 14554, 17 April). Confirm the first day of the wave with the newsroom.
+9. **WEB-001 start date** — `date_start = 2023-11`, while the Webamooz case note describes the Bytescare episode from 19 September 2024 only. Find the source for November 2023 or correct the date.
+
+### Resolved (removed from the queue on 2026-11-28)
+
+- **MON-001 second source** — written confirmation by the newsroom added as SRC-054 (`researcher_verification`, closed vault).
+- **AIPLEX-001 second public source** — SRC-039 (MyBroadband, "ANN7 video 'censorship' fight-back") added alongside SRC-003.
+- **ACT-004 (Ares Rights) registry record** — Ares Rights SL, Registro Mercantil de Barcelona, hoja B-321497; BORME-A-2012-84 linked as primary source.
+- **SRC-022 / SRC-033 / SRC-034 links** — SRC-022 now points to post 14554 (17 April 2026: 358 removals and the "sad statistics"); SRC-033 and SRC-034 pointed to March posts (14258, 14263) and now point to post 14544, the April post naming AIPLEX SOFTWARE PVT LTD. New SRC-091 (post 14544, 21 removals) and SRC-092 (post 14546, 61 removals) added to RESP-005. The newsroom's posts give 21 → 61 → 358; the 25 September decision in favour of 165 was reversed (see the Respublika case note).
 
 ---
 

@@ -9,6 +9,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Changed (data, 2026-11-28): Respublika sources and removal counts; research queue
+- `SRC-022` pointed to post 14258 (8 March 2026, 'Giorgio Armani' removals); it now points to post [14554](https://t.me/respublikaKZmediaNEWS/14554) (17 April 2026), which gives 358 removals from the Facebook page, including the profile logo, and the newsroom's "sad statistics" for December 2025–April 2026 (used by `RESP-005` and `RESP-006`).
+- `SRC-033` and `SRC-034` (inferred AiPlex attribution for `LMC-002`, `LMC-003`) pointed to March posts (14258, 14263); both now point to post [14544](https://t.me/respublikaKZmediaNEWS/14544), the April post naming AIPLEX SOFTWARE PVT LTD.
+- New sources `SRC-091` (post 14544, 21 removals) and `SRC-092` (post 14546, 16 April 2026, 61 removals), added to `RESP-005`.
+- Respublika case note: the removal sequence is **21 → 61 → 358**, as given in the newsroom's posts and in `Respublika_attack_waves_dataset.xlsx`; the 25 September 2026 decision in favour of 21 → 165 → 358 (from the AiPlex/MarkScan investigation summary) is reversed, as no primary source for 165 was found. The `RESP-005` start date (13 vs 15 April) is flagged for confirmation.
+- Webamooz case note: the header and the Bytescare section now record `WEB-001` as `Confirmed` (SRC-050), as in `cases.csv`; the MarkScan episode of 16 April 2026 stays outside the dataset.
+- `docs/data-readiness-audit.md`: Priority Research Queue lists open items only (status as of 2026-11-28); resolved items (MON-001, AIPLEX-001, ACT-004, SRC-022/033/034) moved to a "Resolved" list; new items for the `RESP-005` and `WEB-001` start dates.
+
 ### Changed (data, 2026-11-26): CPJ (2016) follow-up on Ares Rights
 - `ARES-003` (Plan V, December 2015): sender recoded from Ares Rights (`claimed_affiliation`) to `Unknown` / `unattributed_proxy`, since neither CPJ nor other sources name the sender of this complaint; moved to campaign `CAMP-PLANV-2015`. Case ID kept for continuity.
 - New context cases: `CTX-EC-001` ("Acoso a Intag" removed from the director's personal YouTube account, 9 October 2013) and `CTX-EC-002` (Ares Rights complaints on behalf of SECOM to CloudFlare and AWS against Fundamedios, December 2015; no platform action documented).
