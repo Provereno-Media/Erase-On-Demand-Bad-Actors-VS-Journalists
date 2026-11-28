@@ -9,6 +9,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Changed (data, 2026-11-28): Maka Angola 2021 moved to context; Spider-Man restored to CTX-REC-001
+- `ELIM-007` (domain registrar) and `ELIM-009` (Google Search), the 2021 Maka Angola attempt, moved from `cases.csv` to `comparative_cases.csv` as `CTX-AO-001` (`threat_type = no_platform_action`). Per Qurium (SRC-008), the registrar asked its client for an explanation instead of acting and Google stated it had not processed the complaints; confirmed unsuccessful attempts are excluded from the main dataset (methodology §3, §4). IDs `ELIM-007` and `ELIM-009` are retired and will not be reused. Campaign `CAMP-ELIMINALIA-MAKA-2021` no longer exists in `cases.csv`.
+- Dataset counts: 38 episodes in 25 campaigns (33 `Confirmed`, 5 `Unverified`); Eliminalia campaigns in the dataset: 7; countries and targets unchanged (Maka Angola remains through `ELIM-005`).
+- `actors.csv` (ACT-003, ACT-011), README Known Limitations, the Maka Angola 2021 case note and `docs/data-readiness-audit.md` updated accordingly.
+- `CTX-REC-001`: removal of Spider-Man-related content after claims associated with the AiPlex name restored to the summary (r/youtube thread, SRC-093; checked by a Provereno researcher, SRC-094). This reverses the 2026-11-25 change that dropped the Spider-Man incident as not attributed to AiPlex.
+
 ### Fixed (2026-11-28): campaign IDs, README, AI use disclosure
 - `campaign_id` typo corrected in eight Eliminalia campaigns (nine rows of `cases.csv`, ELIM-001…ELIM-009): `CAMP-ELIMINIALIA-…` → `CAMP-ELIMINALIA-…`. No other file referenced these IDs.
 - `README.md`: first paragraph read "Provereno develops the project / Media under…"; now "Provereno Media develops the project under…".

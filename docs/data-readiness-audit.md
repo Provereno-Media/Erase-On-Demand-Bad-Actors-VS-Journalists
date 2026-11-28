@@ -63,10 +63,9 @@ Each case row is assessed across five dimensions:
 | ELIM-004 | ❌ Claimant unknown | ✅ technical_forensic_attribution | ⚠️ Deindexing attempt documented; final removal status unclear | ❌ Unknown | ✅ SRC-004 | ⚠️ Platform action outcome unclear |
 | ELIM-005 | ⚠️ Various purported entities; no real identity confirmed | ✅ technical_forensic_attribution | ⚠️ Hosting complaints documented | ❌ Unknown | ✅ SRC-004; SRC-007 | ⚠️ Claimant identity complexity warrants dedicated case note |
 | ELIM-006 | ⚠️ Same pattern as ELIM-005 | ✅ technical_forensic_attribution | ⚠️ Hosting complaints documented | ❌ Unknown | ✅ SRC-004; SRC-007 | ⚠️ Same |
-| ELIM-007 | ⚠️ Named orgs (Esquerda.net, O Globo) denied filing | ✅ technical_forensic_attribution | ⚠️ Domain complaint documented | ❌ Unknown | ✅ SRC-008 | 🔍 Obtain denial statements from named organizations as primary sources |
 | ELIM-008 | ❌ Claimant unknown; vendor unattributed_proxy | ❌ unattributed_proxy — Eliminalia link not confirmed forensically | ✅ Removal + restoration documented | ✅ Restored | ✅ SRC-009 | ❌ Vendor attribution weak; second source needed to upgrade from unattributed_proxy |
 
-**Cluster priority:** ELIM-008 is the weakest attribution in the Eliminalia cluster. ELIM-007 needs denial statements from named orgs. Remaining cases adequately covered by Qurium forensics.
+**Cluster priority:** ELIM-008 is the weakest attribution in the Eliminalia cluster. Remaining cases adequately covered by Qurium forensics. The 2021 Maka Angola attempt (former ELIM-007 and ELIM-009) was moved to context as `CTX-AO-001` on 2026-11-28: per Qurium, no platform action followed.
 
 ---
 
