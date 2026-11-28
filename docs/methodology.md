@@ -168,9 +168,12 @@ consistent with the project's evidentiary standards.
 
 The following large language models and AI tools were used in preparing this research:
 
-- **Perplexity Deep Research** — for an initial, region-focused collection of data on blocking and a preliminary search for connections between the companies behind it.
-- **Gemma 4 E4B** (deployed locally) and **Claude Sonnet 5** — for automated analysis of Lumen Database statistics and Google’s and Meta’s own reports on their implementation of the Digital Services Act (DSA).
-- **Tesari’s First Resort** — for gathering information about the companies behind the blocking and analyzing their connections.
-- **Perplexity Computer** with **Gemma 4 E4B** (deployed locally), **Claude Sonnet 5**, and **Gemini 3.8. Flash** — for normalizing and labeling the collected data before publication in an open repository.
+- **Perplexity Deep Research** — for the initial region-focused collection of data on takedowns, and for the initial search for links between the companies behind them.
+- **Gemma 4 E4B** (locally deployed) and **Claude Sonnet 5** — for automated analysis of Lumen Database statistics and of Google’s and Meta’s own DSA compliance reports.
+- **Tesari’s First Resort** — for collecting data on the companies behind the takedowns and analyzing their connections.
+- **Gemma 4 E4B** (locally deployed), **Claude Opus 5.5**, **GPT 6 Sol**, and **Gemini 3.8 Flash** — for normalizing and labeling the collected data before uploading it to the open repository.
+- **Claude Fable 5.2** — for proofreading and language review of the study draft.
+
+The same list appears in the report and in `README.md`, which also notes the tools used for this repository only.
 
 All data were independently verified by the study’s authors and editors.

@@ -9,6 +9,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Fixed (2026-11-28): campaign IDs, README, AI use disclosure
+- `campaign_id` typo corrected in eight Eliminalia campaigns (nine rows of `cases.csv`, ELIM-001…ELIM-009): `CAMP-ELIMINIALIA-…` → `CAMP-ELIMINALIA-…`. No other file referenced these IDs.
+- `README.md`: first paragraph read "Provereno develops the project / Media under…"; now "Provereno Media develops the project under…".
+- AI use disclosure aligned with the report (the English report prevails) in `README.md` and `docs/methodology.md`: Claude Opus 5.5 and GPT 6 Sol added to, and Perplexity and Perplexity Computer removed from, the tools used for normalizing and labeling data; Claude Fable 5.2 described as used for proofreading and language review of the study draft (README previously said "draft English translation"; methodology.md did not list it); "Gemini 3.8. Flash" typo fixed. The README keeps Claude Opus 5.5 for the dashboard and case-addition automation, marked as repository-only.
+
 ### Changed (data, 2026-11-28): Respublika sources and removal counts; research queue
 - `SRC-022` pointed to post 14258 (8 March 2026, 'Giorgio Armani' removals); it now points to post [14554](https://t.me/respublikaKZmediaNEWS/14554) (17 April 2026), which gives 358 removals from the Facebook page, including the profile logo, and the newsroom's "sad statistics" for December 2025–April 2026 (used by `RESP-005` and `RESP-006`).
 - `SRC-033` and `SRC-034` (inferred AiPlex attribution for `LMC-002`, `LMC-003`) pointed to March posts (14258, 14263); both now point to post [14544](https://t.me/respublikaKZmediaNEWS/14544), the April post naming AIPLEX SOFTWARE PVT LTD.
