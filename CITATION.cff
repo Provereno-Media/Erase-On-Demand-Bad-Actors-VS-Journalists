@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: "If you use this dataset, please cite it as below."
+message: "If you use this dataset or the report, please cite it as below."
 title: "Erase on Demand: How Bad Actors Silence Independent Journalism"
 version: 1.0.6
 date-released: 2026-11-18
@@ -8,8 +8,30 @@ authors:
   - family-names: "Bannikov"
     given-names: "Pavel"
     affiliation: "Provereno Media"
-  - family-names: "Bakhareva"
-    given-names: "Maria"
-    affiliation: "Provereno Media"
   - name: "Provereno Media"
 repository-code: "https://github.com/Provereno-Media/Erase-On-Demand-Bad-Actors-VS-Journalists"
+url: "https://provereno-media.github.io/Erase-On-Demand-Bad-Actors-VS-Journalists/"
+keywords:
+  - notice and takedown
+  - copyright abuse
+  - Digital Services Act
+  - press freedom
+  - platform accountability
+preferred-citation:
+  type: report
+  title: "Erase on Demand: How Bad Actors Silence Independent Journalism"
+  authors:
+    - name: "Provereno Media"
+  editors:
+    - family-names: "Bakhareva"
+      given-names: "Maria"
+    - family-names: "Fedkevich"
+      given-names: "Daniil"
+  year: 2026
+  publisher:
+    name: "Faktikontrollilabor Provereno MTÜ (Provereno Media)"
+    country: "EE"
+  languages:
+    - en
+  license: CC-BY-4.0
+  url: "https://github.com/Provereno-Media/Erase-On-Demand-Bad-Actors-VS-Journalists/blob/main/report/Erase_on_Demand_EN_2026.pdf"
