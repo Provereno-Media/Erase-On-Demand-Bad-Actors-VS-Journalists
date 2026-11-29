@@ -9,6 +9,7 @@ An open dataset and report on how copyright, trademark and privacy takedown syst
 [![Report: PDF](https://img.shields.io/badge/report-PDF%20%C2%B7%20English-fad342?labelColor=141414)](report/Erase_on_Demand_EN_2026.pdf)
 [![Dataset: 38 episodes](https://img.shields.io/badge/dataset-38%20episodes%20%C2%B7%2025%20campaigns-fad342?labelColor=141414)](data/cases.csv)
 [![License: CC BY 4.0](https://img.shields.io/badge/license-CC%20BY%204.0-fad342?labelColor=141414)](LICENSE.md)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24665383.svg)](https://doi.org/10.5281/zenodo.24665383)
 [![validate](https://github.com/Provereno-Media/Erase-On-Demand-Bad-Actors-VS-Journalists/actions/workflows/validate.yml/badge.svg)](https://github.com/Provereno-Media/Erase-On-Demand-Bad-Actors-VS-Journalists/actions/workflows/validate.yml)
 
 **[Read the report](report/Erase_on_Demand_EN_2026.pdf)** · **[Explore the interactive dataset](https://provereno-media.github.io/Erase-On-Demand-Bad-Actors-VS-Journalists/)** · **[Get the data](#the-data)** · **[Methodology](docs/methodology.md)** · **[How to cite](#how-to-cite)**
@@ -27,6 +28,7 @@ An open dataset and report on how copyright, trademark and privacy takedown syst
 | **Platforms** | Facebook, Instagram, YouTube, Google Search, hosting providers, cloud storage |
 | **Context cases** | 10, outside the inclusion rules |
 | **Sources** · **actors** | 94 · 29 |
+| **DOI** (Zenodo) | [10.5281/zenodo.24665383](https://doi.org/10.5281/zenodo.24665383) (all versions) · release 1.1.0: [10.5281/zenodo.24665385](https://doi.org/10.5281/zenodo.24665385) |
 
 <sub>As of 28 November 2026. The report counts 40 episodes in 26 campaigns: it also includes the 2021 attempt against Maka Angola (two episodes, one campaign), which produced no platform action and is therefore kept here as the context case `CTX-AO-001`.</sub>
 
@@ -180,9 +182,9 @@ See [`CONTRIBUTING.md`](CONTRIBUTING.md) for how to propose a case, submit evide
 
 Use the **Cite this repository** button on GitHub (generated from [`CITATION.cff`](CITATION.cff)), or:
 
-> Provereno Media (2026). *Erase on Demand: How Bad Actors Silence Independent Journalism.* https://github.com/Provereno-Media/Erase-On-Demand-Bad-Actors-VS-Journalists
+> Provereno Media (2026). *Erase on Demand: How Bad Actors Silence Independent Journalism.* Zenodo. https://doi.org/10.5281/zenodo.24665383
 
-A BibTeX entry is in [`LICENSE.md`](LICENSE.md#suggested-citation).
+This DOI covers all versions and always resolves to the latest one; to cite release 1.1.0 specifically, use [10.5281/zenodo.24665385](https://doi.org/10.5281/zenodo.24665385). A BibTeX entry is in [`LICENSE.md`](LICENSE.md#suggested-citation).
 
 ## License and data handling
 

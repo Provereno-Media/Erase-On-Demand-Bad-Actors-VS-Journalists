@@ -9,6 +9,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Added (2026-11-30): Zenodo DOI
+- Release 1.1.0 archived on Zenodo. Concept DOI (all versions, resolves to the latest): [10.5281/zenodo.24665383](https://doi.org/10.5281/zenodo.24665383); release 1.1.0: [10.5281/zenodo.24665385](https://doi.org/10.5281/zenodo.24665385). The concept DOI is used in `CITATION.cff` (top level and `preferred-citation`; both DOIs listed under `identifiers`), the README (badge, "At a glance", "How to cite") and the BibTeX entry in `LICENSE.md`.
+
 ## [1.1.0] - 2026-11-30
 
 First release archived on Zenodo.
