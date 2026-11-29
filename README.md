@@ -14,7 +14,9 @@ under the EU [Citizens, Equality, Rights and Values (CERV) programme](https://ef
 
 ## Narrative report
 
-The narrative report will be published in English and Russian. A link will be added here on publication.
+**[Erase on Demand: How Bad Actors Silence Independent Journalism (PDF, English, 53 pages)](report/Erase_on_Demand_EN_2026.pdf)**
+
+The report analyses the episodes in this dataset, the points of failure in platform notice-and-takedown systems, the relevant provisions of the Digital Services Act and recommendations for platforms, EU institutions and newsrooms. A Russian version will be added to `report/`; where the two versions differ, the English version prevails.
 
 ## What this project studies
 
