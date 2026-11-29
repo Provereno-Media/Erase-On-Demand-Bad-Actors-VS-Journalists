@@ -9,6 +9,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Added (2026-11-29): English report
+- `report/Erase_on_Demand_EN_2026.pdf`: the narrative report "Erase on Demand: How Bad Actors Silence Independent Journalism" in English (53 pages). The Russian version will be added later.
+- README "Narrative report" section and the GitHub Page ("Narrative report" and footer) link to the PDF.
+- `.github/workflows/pages.yml`: the Pages build copies `report/*.pdf` to the site and runs on changes to `report/`.
+
 ### Changed (data, 2026-11-28): Maka Angola 2021 moved to context; Spider-Man restored to CTX-REC-001
 - `ELIM-007` (domain registrar) and `ELIM-009` (Google Search), the 2021 Maka Angola attempt, moved from `cases.csv` to `comparative_cases.csv` as `CTX-AO-001` (`threat_type = no_platform_action`). Per Qurium (SRC-008), the registrar asked its client for an explanation instead of acting and Google stated it had not processed the complaints; confirmed unsuccessful attempts are excluded from the main dataset (methodology §3, §4). IDs `ELIM-007` and `ELIM-009` are retired and will not be reused. Campaign `CAMP-ELIMINALIA-MAKA-2021` no longer exists in `cases.csv`.
 - Counts in `cases.csv`: 38 episodes in 25 campaigns (33 `Confirmed`, 5 `Unverified`); countries and targets unchanged (Maka Angola remains through `ELIM-005`). The report keeps 40 episodes, 26 campaigns and eight Eliminalia campaigns, counting the 2021 Maka Angola attempt, and notes that the repository lists it as a context case.
