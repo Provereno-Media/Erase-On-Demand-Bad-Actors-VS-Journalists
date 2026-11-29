@@ -9,6 +9,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Changed (2026-11-29): report block moved to the top of the GitHub Page
+- `site/index.html`: the "Narrative report" block moved from the bottom of "About the data" to directly below the headline figures, with a download button and a "Report" item in the navigation. The block notes that the report counts 40 episodes in 26 campaigns, including the 2021 Maka Angola attempt listed as a context case.
+
 ### Added (2026-11-29): English report
 - `report/Erase_on_Demand_EN_2026.pdf`: the narrative report "Erase on Demand: How Bad Actors Silence Independent Journalism" in English (53 pages). The Russian version will be added later.
 - README "Narrative report" section and the GitHub Page ("Narrative report" and footer) link to the PDF.
