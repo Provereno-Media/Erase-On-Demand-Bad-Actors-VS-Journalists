@@ -32,7 +32,7 @@ An open dataset and report on how copyright, trademark and privacy takedown syst
 
 ## About the project
 
-The central object of analysis is not individual vendors (AiPlex, MarkScan, Eliminalia and similar actors) but the structural failure of platform enforcement systems: privileged "trusted" reporting channels, automated takedown pipelines that operate without content verification, and the absence of effective oversight under the EU Digital Services Act (DSA).
+The central object of analysis is not individual vendors but the structural failure of platform enforcement systems: privileged "trusted" reporting channels, automated takedown pipelines that operate without content verification, and the absence of effective oversight under the EU Digital Services Act (DSA).
 
 The dataset documents observed episodes in which copyright, trademark or privacy/GDPR enforcement mechanisms on Meta, Google Search, YouTube, hosting providers and domain registrars were used to remove or restrict content belonging to media outlets, media projects and civil society organizations.
 
