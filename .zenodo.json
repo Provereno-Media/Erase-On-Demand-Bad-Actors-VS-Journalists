@@ -1,0 +1,49 @@
+{
+  "upload_type": "dataset",
+  "title": "Erase on Demand: How Bad Actors Silence Independent Journalism",
+  "version": "1.1.0",
+  "description": "<p>An open dataset and narrative report on how copyright, trademark and privacy takedown systems of online platforms (Meta, Google Search, YouTube, hosting providers, domain registrars) are used against independent media, journalists' organizations and civil society.</p><p>The archive contains the main dataset (<code>data/cases.csv</code>: 38 platform-level episodes in 25 campaigns, 2013–2026), context cases, the source and actor registries, a Frictionless Data Package descriptor, the methodology, codebook and verification protocol, and the English report (<code>report/Erase_on_Demand_EN_2026.pdf</code>). The report counts 40 episodes in 26 campaigns, including the 2021 Maka Angola attempt, which the dataset keeps as a context case.</p><p>Provereno Media produced this study with support from the European Fact-Checking Standards Network (EFCSN) under the EU Citizens, Equality, Rights and Values (CERV) programme, grant No. 101236606. Co-funded by the European Union. Views and opinions expressed are however those of the author(s) only and do not necessarily reflect those of the European Union or the European Education and Culture Executive Agency (EACEA). Neither the European Union nor the granting authority can be held responsible for them.</p>",
+  "creators": [
+    {
+      "name": "Bannikov, Pavel",
+      "affiliation": "Provereno Media"
+    },
+    {
+      "name": "Provereno Media"
+    }
+  ],
+  "contributors": [
+    {
+      "name": "Bakhareva, Maria",
+      "affiliation": "Provereno Media",
+      "type": "Editor"
+    },
+    {
+      "name": "Fedkevich, Daniil",
+      "affiliation": "Provereno Media",
+      "type": "Editor"
+    },
+    {
+      "name": "Arapova, Galina",
+      "type": "Other"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "language": "eng",
+  "keywords": [
+    "notice and takedown",
+    "copyright abuse",
+    "Digital Services Act",
+    "press freedom",
+    "platform accountability",
+    "DMCA",
+    "GDPR"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://provereno-media.github.io/Erase-On-Demand-Bad-Actors-VS-Journalists/",
+      "relation": "isDocumentedBy",
+      "resource_type": "other"
+    }
+  ]
+}

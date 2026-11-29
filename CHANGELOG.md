@@ -9,6 +9,18 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.1.0] - 2026-11-30
+
+First release archived on Zenodo.
+
+**Summary**
+- English narrative report added (`report/Erase_on_Demand_EN_2026.pdf`) and linked from the README and the GitHub Page.
+- Main dataset: 38 episodes in 25 campaigns (33 `Confirmed`, 5 `Unverified`), 94 sources, 29 actors, 10 context cases. The report counts 40 episodes in 26 campaigns, including the 2021 Maka Angola attempt, kept here as the context case `CTX-AO-001`.
+- New episodes since 1.0.6: Le Monde (`LEMONDE-001`), AsiaTerra (`ASIATERRA-002`), LaRepública (`LAREP-001`, `LAREP-002`), Focus Ecuador (`FOCUS-001`); Plan V (`ARES-003`) recoded.
+- Respublika: primary-source links and the removal sequence 21 → 61 → 358 restored.
+- Campaign IDs `CAMP-ELIMINIALIA-…` corrected to `CAMP-ELIMINALIA-…`.
+- README restructured; AI use disclosure aligned with the report; `CITATION.cff` aligned with the report credits; `.zenodo.json` added for the Zenodo record.
+
 ### Changed (2026-11-29): README restructured
 - `README.md`: centred header with badges and quick links (report, interactive dataset, data, methodology, citation); "At a glance" table with headline figures; data files table and a Python quick start; verification levels as a table; context-only scope and the repository tree in collapsible sections; "How to cite" section. Content is otherwise unchanged; the Known Limitations heading no longer carries the outdated "v1.0.4" label.
 
