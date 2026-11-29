@@ -26,7 +26,7 @@ Full legal text: [https://creativecommons.org/licenses/by/4.0/legalcode](https:/
   publisher    = {GitHub},
   journal      = {GitHub repository},
   howpublished = {\url{https://github.com/Provereno-Media/Erase-On-Demand-Bad-Actors-VS-Journalists}},
-  doi          = {10.5281/zenodo.24665385}
+  doi          = {10.5281/zenodo.24665383}
 }
 ```
 
