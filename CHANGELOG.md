@@ -9,6 +9,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Changed (2026-11-29): README restructured
+- `README.md`: centred header with badges and quick links (report, interactive dataset, data, methodology, citation); "At a glance" table with headline figures; data files table and a Python quick start; verification levels as a table; context-only scope and the repository tree in collapsible sections; "How to cite" section. Content is otherwise unchanged; the Known Limitations heading no longer carries the outdated "v1.0.4" label.
+
 ### Changed (2026-11-29): report block moved to the top of the GitHub Page
 - `site/index.html`: the "Narrative report" block moved from the bottom of "About the data" to directly below the headline figures, with a download button and a "Report" item in the navigation. The block notes that the report counts 40 episodes in 26 campaigns, including the 2021 Maka Angola attempt listed as a context case.
 
