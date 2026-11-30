@@ -9,6 +9,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Added (2026-11-30): Russian report
+- `report/Erase_on_Demand_RU_2026.pdf`: Russian version of the report, *Зачистка по запросу: как недобросовестные акторы заставляют замолчать независимую журналистику* (64 pages, imprint with the DOI). Where the two versions differ, the English version prevails.
+- README (badge, quick links, "About the project", repository tree) and the GitHub Page (report block button, footer) link to both PDFs.
+
+### Changed (2026-11-30): DOI in the report PDF
+- `report/Erase_on_Demand_EN_2026.pdf`: imprint page now lists the concept DOI [10.5281/zenodo.24665383](https://doi.org/10.5281/zenodo.24665383) and includes it in the "Cite as" line. Text and pagination are otherwise unchanged (53 pages).
+
 ### Added (2026-11-30): DOI on the GitHub Page
 - `site/index.html`: concept DOI [10.5281/zenodo.24665383](https://doi.org/10.5281/zenodo.24665383) shown in the report block and as a "Cite as" line in the footer.
 
