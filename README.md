@@ -6,13 +6,14 @@
 
 An open dataset and report on how copyright, trademark and privacy takedown systems of online platforms are used against independent media, journalists' organizations and civil society.
 
-[![Report: PDF](https://img.shields.io/badge/report-PDF%20%C2%B7%20English-fad342?labelColor=141414)](report/Erase_on_Demand_EN_2026.pdf)
+[![Report: PDF, English](https://img.shields.io/badge/report-PDF%20%C2%B7%20English-fad342?labelColor=141414)](report/Erase_on_Demand_EN_2026.pdf)
+[![Report: PDF, Russian](https://img.shields.io/badge/%D0%B4%D0%BE%D0%BA%D0%BB%D0%B0%D0%B4-PDF%20%C2%B7%20%D1%80%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9-fad342?labelColor=141414)](report/Erase_on_Demand_RU_2026.pdf)
 [![Dataset: 38 episodes](https://img.shields.io/badge/dataset-38%20episodes%20%C2%B7%2025%20campaigns-fad342?labelColor=141414)](data/cases.csv)
 [![License: CC BY 4.0](https://img.shields.io/badge/license-CC%20BY%204.0-fad342?labelColor=141414)](LICENSE.md)
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24665383.svg)](https://doi.org/10.5281/zenodo.24665383)
 [![validate](https://github.com/Provereno-Media/Erase-On-Demand-Bad-Actors-VS-Journalists/actions/workflows/validate.yml/badge.svg)](https://github.com/Provereno-Media/Erase-On-Demand-Bad-Actors-VS-Journalists/actions/workflows/validate.yml)
 
-**[Read the report](report/Erase_on_Demand_EN_2026.pdf)** · **[Explore the interactive dataset](https://provereno-media.github.io/Erase-On-Demand-Bad-Actors-VS-Journalists/)** · **[Get the data](#the-data)** · **[Methodology](docs/methodology.md)** · **[How to cite](#how-to-cite)**
+**[Read the report](report/Erase_on_Demand_EN_2026.pdf)** ([на русском](report/Erase_on_Demand_RU_2026.pdf)) · **[Explore the interactive dataset](https://provereno-media.github.io/Erase-On-Demand-Bad-Actors-VS-Journalists/)** · **[Get the data](#the-data)** · **[Methodology](docs/methodology.md)** · **[How to cite](#how-to-cite)**
 
 </div>
 
@@ -38,7 +39,7 @@ The central object of analysis is not individual vendors but the structural fail
 
 The dataset documents observed episodes in which copyright, trademark or privacy/GDPR enforcement mechanisms on Meta, Google Search, YouTube, hosting providers and domain registrars were used to remove or restrict content belonging to media outlets, media projects and civil society organizations.
 
-**The report** — [*Erase on Demand: How Bad Actors Silence Independent Journalism*](report/Erase_on_Demand_EN_2026.pdf) (PDF, English, 53 pages) — analyses these episodes, the points of failure in platform notice-and-takedown systems, the relevant provisions of the DSA and recommendations for platforms, EU institutions and newsrooms. A Russian version will be added to `report/`; where the two versions differ, the English version prevails.
+**The report** — [*Erase on Demand: How Bad Actors Silence Independent Journalism*](report/Erase_on_Demand_EN_2026.pdf) (PDF, English, 53 pages) — analyses these episodes, the points of failure in platform notice-and-takedown systems, the relevant provisions of the DSA and recommendations for platforms, EU institutions and newsrooms. A Russian version is also available: [*Зачистка по запросу: как недобросовестные акторы заставляют замолчать независимую журналистику*](report/Erase_on_Demand_RU_2026.pdf) (PDF, 64 pages). Where the two versions differ, the English version prevails.
 
 Provereno Media develops the project under the EU [Citizens, Equality, Rights and Values (CERV) programme](https://efcsn.com/cerv-2026/) through the European Fact-Checking Standards Network (EFCSN).
 
@@ -158,6 +159,7 @@ docs/
   data-readiness-audit.md  Status of each candidate case
 report/
   Erase_on_Demand_EN_2026.pdf  Narrative report (English)
+  Erase_on_Demand_RU_2026.pdf  Narrative report (Russian)
 scripts/
   validate.py              Dataset integrity check
 site/
